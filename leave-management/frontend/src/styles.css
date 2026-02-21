@@ -1,0 +1,72 @@
+body {
+  background: linear-gradient(to right, #74ebd5, #acb6e5);
+  font-family: 'Arial', sans-serif;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.container {
+  max-width: 1000px;
+  margin-top: 20px;
+}
+
+/* Card */
+.card {
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Table hover effect */
+.table-hover tbody tr:hover {
+  background-color: rgba(0,0,0,0.05);
+}
+
+/* Buttons */
+.btn-primary { background-color: #4a90e2; border: none; }
+.btn-primary:hover { background-color: #357abd; }
+.btn-success { background-color: #28a745; border: none; }
+.btn-danger { background-color: #dc3545; border: none; }
+
+/* Navbar */
+.navbar {
+  height: 56px;
+}
+/* Navbar */
+.navbar {
+  height: 56px;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  position: fixed;
+  top: 56px; /* below navbar */
+  left: 0;
+}
+
+.sidebar-item {
+  cursor: pointer;
+  padding: 10px 5px;
+  border-radius: 5px;
+}
+
+.sidebar-item:hover {
+  background-color: rgba(255,255,255,0.1);
+}
+
+/* Main container */
+.container {
+  margin-left: 220px; /* to avoid sidebar overlap */
+  padding-top: 20px;
+}
+
+/* Table styling */
+.table {
+  background: #fff;
+  border-radius: 8px;
+}
+
+body {
+  background-color: #f0f2f5;
+  font-family: Arial, sans-serif;
+}
